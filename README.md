@@ -7,7 +7,6 @@ A simple REST API built with JavaScript and Express to demonstrate software test
 - Node.js
 - Express
 - Jest
-- Supertest
 
 ## Running the project
 
